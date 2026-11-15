@@ -5,13 +5,20 @@
   <link>https://qffdhruba1123.github.io/grocery-analysis/</link>
   <description>Weekly supermarket price comparison for Munich — ALDI, Lidl, REWE, EDEKA, Kaufland, PENNY and more.</description>
   <language>de-de</language>
-  <lastBuildDate>Thu, 12 Nov 2026 15:48:04 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 15 Nov 2026 23:01:19 +0000</lastBuildDate>
+  <item>
+    <title>Week 47, 2026 — Munich Grocery Deals</title>
+    <link>https://qffdhruba1123.github.io/grocery-analysis/report_W47_2026.html</link>
+    <guid isPermaLink="true">https://qffdhruba1123.github.io/grocery-analysis/report_W47_2026.html</guid>
+    <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+    <description>46 great deals out of 91 tracked categories.</description>
+  </item>
   <item>
     <title>Week 46, 2026 — Munich Grocery Deals</title>
     <link>https://qffdhruba1123.github.io/grocery-analysis/report_W46_2026.html</link>
     <guid isPermaLink="true">https://qffdhruba1123.github.io/grocery-analysis/report_W46_2026.html</guid>
     <pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
-    <description>45 great deals out of 94 tracked categories.</description>
+    <description>Weekly supermarket price comparison for Munich.</description>
   </item>
   <item>
     <title>Week 45, 2026 — Munich Grocery Deals</title>
@@ -102,13 +109,6 @@
     <link>https://qffdhruba1123.github.io/grocery-analysis/report_W33_2026.html</link>
     <guid isPermaLink="true">https://qffdhruba1123.github.io/grocery-analysis/report_W33_2026.html</guid>
     <pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
-    <description>Weekly supermarket price comparison for Munich.</description>
-  </item>
-  <item>
-    <title>Week 32, 2026 — Munich Grocery Deals</title>
-    <link>https://qffdhruba1123.github.io/grocery-analysis/report_W32_2026.html</link>
-    <guid isPermaLink="true">https://qffdhruba1123.github.io/grocery-analysis/report_W32_2026.html</guid>
-    <pubDate>Mon, 03 Aug 2026 08:00:00 +0000</pubDate>
     <description>Weekly supermarket price comparison for Munich.</description>
   </item>
 </channel>
